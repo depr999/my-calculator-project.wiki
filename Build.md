@@ -1,5 +1,7 @@
 # Как собрать проект
 
+📚 [Автогенерация из кода (Doxygen)](file://wsl.localhost/Ubuntu/home/depress/work/my-calculator-project/docs/html/index.html)
+
 Чтобы собрать этот проект локально:
 
 ### 📦 Зависимости
