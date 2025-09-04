@@ -1,6 +1,6 @@
 # Как собрать проект
 
-📚 [Автогенерация из кода (Doxygen)](file://wsl.localhost/Ubuntu/home/depress/work/my-calculator-project/docs/html/index.html)
+📚 [Автогенерация из кода (Doxygen)](https://depr999.github.io/my-calculator-project/)
 
 Чтобы собрать этот проект локально:
 
